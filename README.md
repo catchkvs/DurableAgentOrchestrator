@@ -1,0 +1,2 @@
+# Durable Agent Orchestrator
+Its goal is to persist the states of an agentic system with appropriate checkpoints so that in case of any agent failure the task can be restarted or retried from the same point. 
